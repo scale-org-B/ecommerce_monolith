@@ -1,0 +1,1442 @@
+{
+  "canvas": {
+    "version": "2.2.11",
+    "width": 2000,
+    "height": 2000,
+    "scrollTop": -212,
+    "scrollLeft": -248,
+    "zoomLevel": 0.8,
+    "show": {
+      "tableComment": true,
+      "columnComment": true,
+      "columnDataType": true,
+      "columnDefault": true,
+      "columnAutoIncrement": false,
+      "columnPrimaryKey": true,
+      "columnUnique": false,
+      "columnNotNull": true,
+      "relationship": true
+    },
+    "database": "MySQL",
+    "databaseName": "",
+    "canvasType": "ERD",
+    "language": "GraphQL",
+    "tableCase": "pascalCase",
+    "columnCase": "camelCase",
+    "highlightTheme": "VS2015",
+    "bracketType": "none",
+    "setting": {
+      "relationshipDataTypeSync": true,
+      "relationshipOptimization": false,
+      "columnOrder": [
+        "columnName",
+        "columnDataType",
+        "columnNotNull",
+        "columnUnique",
+        "columnAutoIncrement",
+        "columnDefault",
+        "columnComment"
+      ]
+    },
+    "pluginSerializationMap": {}
+  },
+  "table": {
+    "tables": [
+      {
+        "name": "category",
+        "comment": "",
+        "columns": [
+          {
+            "name": "id",
+            "comment": "",
+            "dataType": "",
+            "default": "",
+            "option": {
+              "autoIncrement": false,
+              "primaryKey": true,
+              "unique": false,
+              "notNull": true
+            },
+            "ui": {
+              "active": false,
+              "pk": true,
+              "fk": false,
+              "pfk": false,
+              "widthName": 60,
+              "widthComment": 60,
+              "widthDataType": 60,
+              "widthDefault": 60
+            },
+            "id": "4be9121c-3f53-4cbb-86e3-2fcca079188c"
+          },
+          {
+            "name": "category_code",
+            "comment": "",
+            "dataType": "",
+            "default": "",
+            "option": {
+              "autoIncrement": false,
+              "primaryKey": false,
+              "unique": false,
+              "notNull": false
+            },
+            "ui": {
+              "active": false,
+              "pk": false,
+              "fk": false,
+              "pfk": false,
+              "widthName": 80.06488037109375,
+              "widthComment": 60,
+              "widthDataType": 60,
+              "widthDefault": 60
+            },
+            "id": "3ea6bd5b-29c6-4b90-8af8-346d589367fb"
+          },
+          {
+            "name": "parent_category_id",
+            "comment": "",
+            "dataType": "",
+            "default": "",
+            "option": {
+              "autoIncrement": false,
+              "primaryKey": false,
+              "unique": false,
+              "notNull": true
+            },
+            "ui": {
+              "active": false,
+              "pk": false,
+              "fk": true,
+              "pfk": false,
+              "widthName": 103.82882690429688,
+              "widthComment": 60,
+              "widthDataType": 60,
+              "widthDefault": 60
+            },
+            "id": "f68f9bdf-7508-47a7-8437-6d3b5681686c"
+          }
+        ],
+        "ui": {
+          "active": false,
+          "left": 511.5,
+          "top": 86.75,
+          "zIndex": 1,
+          "widthName": 60,
+          "widthComment": 60
+        },
+        "visible": true,
+        "id": "873bea83-1683-4030-8811-59488d98422a"
+      },
+      {
+        "name": "phone",
+        "comment": "",
+        "columns": [
+          {
+            "name": "id",
+            "comment": "",
+            "dataType": "",
+            "default": "",
+            "option": {
+              "autoIncrement": false,
+              "primaryKey": true,
+              "unique": false,
+              "notNull": true
+            },
+            "ui": {
+              "active": false,
+              "pk": true,
+              "fk": false,
+              "pfk": false,
+              "widthName": 60,
+              "widthComment": 60,
+              "widthDataType": 60,
+              "widthDefault": 60
+            },
+            "id": "6cbb7eab-f58e-45f0-a2ed-804b6004e0da"
+          },
+          {
+            "name": "이름",
+            "comment": "",
+            "dataType": "",
+            "default": "",
+            "option": {
+              "autoIncrement": false,
+              "primaryKey": false,
+              "unique": false,
+              "notNull": false
+            },
+            "ui": {
+              "active": false,
+              "pk": false,
+              "fk": false,
+              "pfk": false,
+              "widthName": 60,
+              "widthComment": 60,
+              "widthDataType": 60,
+              "widthDefault": 60
+            },
+            "id": "22d6d1b2-1d48-4572-8853-b9f68e1f2bfc"
+          },
+          {
+            "name": "제조사",
+            "comment": "",
+            "dataType": "",
+            "default": "",
+            "option": {
+              "autoIncrement": false,
+              "primaryKey": false,
+              "unique": false,
+              "notNull": false
+            },
+            "ui": {
+              "active": false,
+              "pk": false,
+              "fk": false,
+              "pfk": false,
+              "widthName": 60,
+              "widthComment": 60,
+              "widthDataType": 60,
+              "widthDefault": 60
+            },
+            "id": "b42ae5ef-41e8-4bc6-a0de-cbb07cebc455"
+          },
+          {
+            "name": "수량",
+            "comment": "",
+            "dataType": "",
+            "default": "",
+            "option": {
+              "autoIncrement": false,
+              "primaryKey": false,
+              "unique": false,
+              "notNull": false
+            },
+            "ui": {
+              "active": false,
+              "pk": false,
+              "fk": false,
+              "pfk": false,
+              "widthName": 60,
+              "widthComment": 60,
+              "widthDataType": 60,
+              "widthDefault": 60
+            },
+            "id": "51b10148-566b-47d8-acb2-841a5333dce4"
+          },
+          {
+            "name": "가격",
+            "comment": "",
+            "dataType": "",
+            "default": "",
+            "option": {
+              "autoIncrement": false,
+              "primaryKey": false,
+              "unique": false,
+              "notNull": false
+            },
+            "ui": {
+              "active": false,
+              "pk": false,
+              "fk": false,
+              "pfk": false,
+              "widthName": 60,
+              "widthComment": 60,
+              "widthDataType": 60,
+              "widthDefault": 60
+            },
+            "id": "a87231ce-f588-4be0-891a-125a78d1e933"
+          },
+          {
+            "name": "created_at",
+            "comment": "",
+            "dataType": "",
+            "default": "",
+            "option": {
+              "autoIncrement": false,
+              "primaryKey": false,
+              "unique": false,
+              "notNull": false
+            },
+            "ui": {
+              "active": false,
+              "pk": false,
+              "fk": false,
+              "pfk": false,
+              "widthName": 60,
+              "widthComment": 60,
+              "widthDataType": 60,
+              "widthDefault": 60
+            },
+            "id": "2ccd66d2-4c8b-4404-beb2-56e7eb708314"
+          },
+          {
+            "name": "updated_at",
+            "comment": "",
+            "dataType": "",
+            "default": "",
+            "option": {
+              "autoIncrement": false,
+              "primaryKey": false,
+              "unique": false,
+              "notNull": false
+            },
+            "ui": {
+              "active": false,
+              "pk": false,
+              "fk": false,
+              "pfk": false,
+              "widthName": 62.384918212890625,
+              "widthComment": 60,
+              "widthDataType": 60,
+              "widthDefault": 60
+            },
+            "id": "ea9cd344-4208-4511-81b4-4fa119d51085"
+          },
+          {
+            "name": "color",
+            "comment": "",
+            "dataType": "",
+            "default": "",
+            "option": {
+              "autoIncrement": false,
+              "primaryKey": false,
+              "unique": false,
+              "notNull": false
+            },
+            "ui": {
+              "active": false,
+              "pk": false,
+              "fk": false,
+              "pfk": false,
+              "widthName": 60,
+              "widthComment": 60,
+              "widthDataType": 60,
+              "widthDefault": 60
+            },
+            "id": "1eba51f3-b35c-4d8d-ab3b-756f529cb825"
+          },
+          {
+            "name": "is_smartphone",
+            "comment": "",
+            "dataType": "",
+            "default": "",
+            "option": {
+              "autoIncrement": false,
+              "primaryKey": false,
+              "unique": false,
+              "notNull": false
+            },
+            "ui": {
+              "active": false,
+              "pk": false,
+              "fk": false,
+              "pfk": false,
+              "widthName": 80.31187438964844,
+              "widthComment": 60,
+              "widthDataType": 60,
+              "widthDefault": 60
+            },
+            "id": "18432cd7-c9c0-4c62-ba10-3533ee1ee672"
+          },
+          {
+            "name": "usb_type",
+            "comment": "",
+            "dataType": "",
+            "default": "",
+            "option": {
+              "autoIncrement": false,
+              "primaryKey": false,
+              "unique": false,
+              "notNull": false
+            },
+            "ui": {
+              "active": false,
+              "pk": false,
+              "fk": false,
+              "pfk": false,
+              "widthName": 60,
+              "widthComment": 60,
+              "widthDataType": 60,
+              "widthDefault": 60
+            },
+            "id": "86806e5c-5057-4480-af8d-d00be75d6897"
+          },
+          {
+            "name": "category_id",
+            "comment": "",
+            "dataType": "",
+            "default": "",
+            "option": {
+              "autoIncrement": false,
+              "primaryKey": false,
+              "unique": false,
+              "notNull": true
+            },
+            "ui": {
+              "active": false,
+              "pk": false,
+              "fk": true,
+              "pfk": false,
+              "widthName": 63.72389221191406,
+              "widthComment": 60,
+              "widthDataType": 60,
+              "widthDefault": 60
+            },
+            "id": "7aa139c3-a13e-4493-9ad2-83053bbaf12b"
+          }
+        ],
+        "ui": {
+          "active": false,
+          "left": 82,
+          "top": 315.5,
+          "zIndex": 2,
+          "widthName": 60,
+          "widthComment": 60
+        },
+        "visible": true,
+        "id": "81e102b2-bb4f-4bee-9c81-8675cc4dd4b3"
+      },
+      {
+        "name": "cloth",
+        "comment": "",
+        "columns": [
+          {
+            "name": "id",
+            "comment": "",
+            "dataType": "",
+            "default": "",
+            "option": {
+              "autoIncrement": false,
+              "primaryKey": true,
+              "unique": false,
+              "notNull": true
+            },
+            "ui": {
+              "active": false,
+              "pk": true,
+              "fk": false,
+              "pfk": false,
+              "widthName": 60,
+              "widthComment": 60,
+              "widthDataType": 60,
+              "widthDefault": 60
+            },
+            "id": "0c10c577-633b-432b-a846-4847d55a52c5"
+          },
+          {
+            "name": "이름",
+            "comment": "",
+            "dataType": "",
+            "default": "",
+            "option": {
+              "autoIncrement": false,
+              "primaryKey": false,
+              "unique": false,
+              "notNull": false
+            },
+            "ui": {
+              "active": false,
+              "pk": false,
+              "fk": false,
+              "pfk": false,
+              "widthName": 60,
+              "widthComment": 60,
+              "widthDataType": 60,
+              "widthDefault": 60
+            },
+            "id": "c66180da-e95f-4561-8fee-37421390afe0"
+          },
+          {
+            "name": "제조사",
+            "comment": "",
+            "dataType": "",
+            "default": "",
+            "option": {
+              "autoIncrement": false,
+              "primaryKey": false,
+              "unique": false,
+              "notNull": false
+            },
+            "ui": {
+              "active": false,
+              "pk": false,
+              "fk": false,
+              "pfk": false,
+              "widthName": 60,
+              "widthComment": 60,
+              "widthDataType": 60,
+              "widthDefault": 60
+            },
+            "id": "f35a87f0-8d5e-4f56-9a03-44572a5ca5f0"
+          },
+          {
+            "name": "수량",
+            "comment": "",
+            "dataType": "",
+            "default": "",
+            "option": {
+              "autoIncrement": false,
+              "primaryKey": false,
+              "unique": false,
+              "notNull": false
+            },
+            "ui": {
+              "active": false,
+              "pk": false,
+              "fk": false,
+              "pfk": false,
+              "widthName": 60,
+              "widthComment": 60,
+              "widthDataType": 60,
+              "widthDefault": 60
+            },
+            "id": "a299f24f-5601-4590-bfcb-6bfe0de069a7"
+          },
+          {
+            "name": "가격",
+            "comment": "",
+            "dataType": "",
+            "default": "",
+            "option": {
+              "autoIncrement": false,
+              "primaryKey": false,
+              "unique": false,
+              "notNull": false
+            },
+            "ui": {
+              "active": false,
+              "pk": false,
+              "fk": false,
+              "pfk": false,
+              "widthName": 60,
+              "widthComment": 60,
+              "widthDataType": 60,
+              "widthDefault": 60
+            },
+            "id": "f0124af2-fce5-4e33-a084-15ba14d1ed77"
+          },
+          {
+            "name": "created_at",
+            "comment": "",
+            "dataType": "",
+            "default": "",
+            "option": {
+              "autoIncrement": false,
+              "primaryKey": false,
+              "unique": false,
+              "notNull": false
+            },
+            "ui": {
+              "active": false,
+              "pk": false,
+              "fk": false,
+              "pfk": false,
+              "widthName": 60,
+              "widthComment": 60,
+              "widthDataType": 60,
+              "widthDefault": 60
+            },
+            "id": "a346bd06-1b1d-47ec-9a0a-3e2b3ae63896"
+          },
+          {
+            "name": "updated_at",
+            "comment": "",
+            "dataType": "",
+            "default": "",
+            "option": {
+              "autoIncrement": false,
+              "primaryKey": false,
+              "unique": false,
+              "notNull": false
+            },
+            "ui": {
+              "active": false,
+              "pk": false,
+              "fk": false,
+              "pfk": false,
+              "widthName": 62.384918212890625,
+              "widthComment": 60,
+              "widthDataType": 60,
+              "widthDefault": 60
+            },
+            "id": "caa0f11d-9ef2-43cf-abfb-c6b178922ce5"
+          },
+          {
+            "name": "부위",
+            "comment": "상의/하의/신발/등..",
+            "dataType": "",
+            "default": "",
+            "option": {
+              "autoIncrement": false,
+              "primaryKey": false,
+              "unique": false,
+              "notNull": false
+            },
+            "ui": {
+              "active": false,
+              "pk": false,
+              "fk": false,
+              "pfk": false,
+              "widthName": 60,
+              "widthComment": 99.77293395996094,
+              "widthDataType": 60,
+              "widthDefault": 60
+            },
+            "id": "17290bf4-e040-419f-8656-0e7c814e6d99"
+          },
+          {
+            "name": "재질",
+            "comment": "",
+            "dataType": "",
+            "default": "",
+            "option": {
+              "autoIncrement": false,
+              "primaryKey": false,
+              "unique": false,
+              "notNull": false
+            },
+            "ui": {
+              "active": false,
+              "pk": false,
+              "fk": false,
+              "pfk": false,
+              "widthName": 60,
+              "widthComment": 60,
+              "widthDataType": 60,
+              "widthDefault": 60
+            },
+            "id": "8401da70-fbaf-4208-9a86-3000d825cdf9"
+          },
+          {
+            "name": "디자이너",
+            "comment": "",
+            "dataType": "",
+            "default": "",
+            "option": {
+              "autoIncrement": false,
+              "primaryKey": false,
+              "unique": false,
+              "notNull": false
+            },
+            "ui": {
+              "active": false,
+              "pk": false,
+              "fk": false,
+              "pfk": false,
+              "widthName": 60,
+              "widthComment": 60,
+              "widthDataType": 60,
+              "widthDefault": 60
+            },
+            "id": "16de917e-8c11-4c12-b21c-32b328844819"
+          },
+          {
+            "name": "category_id",
+            "comment": "",
+            "dataType": "",
+            "default": "",
+            "option": {
+              "autoIncrement": false,
+              "primaryKey": false,
+              "unique": false,
+              "notNull": true
+            },
+            "ui": {
+              "active": false,
+              "pk": false,
+              "fk": true,
+              "pfk": false,
+              "widthName": 63.72389221191406,
+              "widthComment": 60,
+              "widthDataType": 60,
+              "widthDefault": 60
+            },
+            "id": "39ffb4ad-3175-4c7c-9774-c49d1269f1ac"
+          }
+        ],
+        "ui": {
+          "active": false,
+          "left": 512,
+          "top": 313.75,
+          "zIndex": 3,
+          "widthName": 60,
+          "widthComment": 60
+        },
+        "visible": true,
+        "id": "ac179883-b5f2-4655-b8cf-5daa55adc503"
+      },
+      {
+        "name": "furniture",
+        "comment": "",
+        "columns": [
+          {
+            "name": "id",
+            "comment": "",
+            "dataType": "",
+            "default": "",
+            "option": {
+              "autoIncrement": false,
+              "primaryKey": true,
+              "unique": false,
+              "notNull": true
+            },
+            "ui": {
+              "active": false,
+              "pk": true,
+              "fk": false,
+              "pfk": false,
+              "widthName": 60,
+              "widthComment": 60,
+              "widthDataType": 60,
+              "widthDefault": 60
+            },
+            "id": "4d15a003-66ef-4c0a-90f9-9c059c9d7460"
+          },
+          {
+            "name": "이름",
+            "comment": "",
+            "dataType": "",
+            "default": "",
+            "option": {
+              "autoIncrement": false,
+              "primaryKey": false,
+              "unique": false,
+              "notNull": false
+            },
+            "ui": {
+              "active": false,
+              "pk": false,
+              "fk": false,
+              "pfk": false,
+              "widthName": 60,
+              "widthComment": 60,
+              "widthDataType": 60,
+              "widthDefault": 60
+            },
+            "id": "e3151ea3-6126-4553-b9ab-7d1598853e7d"
+          },
+          {
+            "name": "제조사",
+            "comment": "",
+            "dataType": "",
+            "default": "",
+            "option": {
+              "autoIncrement": false,
+              "primaryKey": false,
+              "unique": false,
+              "notNull": false
+            },
+            "ui": {
+              "active": false,
+              "pk": false,
+              "fk": false,
+              "pfk": false,
+              "widthName": 60,
+              "widthComment": 60,
+              "widthDataType": 60,
+              "widthDefault": 60
+            },
+            "id": "1256c3b2-b1cb-4be9-bc98-eef74dc4aae5"
+          },
+          {
+            "name": "수량",
+            "comment": "",
+            "dataType": "",
+            "default": "",
+            "option": {
+              "autoIncrement": false,
+              "primaryKey": false,
+              "unique": false,
+              "notNull": false
+            },
+            "ui": {
+              "active": false,
+              "pk": false,
+              "fk": false,
+              "pfk": false,
+              "widthName": 60,
+              "widthComment": 60,
+              "widthDataType": 60,
+              "widthDefault": 60
+            },
+            "id": "e057bc5e-8735-410d-8108-420a752d0843"
+          },
+          {
+            "name": "가격",
+            "comment": "",
+            "dataType": "",
+            "default": "",
+            "option": {
+              "autoIncrement": false,
+              "primaryKey": false,
+              "unique": false,
+              "notNull": false
+            },
+            "ui": {
+              "active": false,
+              "pk": false,
+              "fk": false,
+              "pfk": false,
+              "widthName": 60,
+              "widthComment": 60,
+              "widthDataType": 60,
+              "widthDefault": 60
+            },
+            "id": "b8101695-9e0c-447b-a6f8-62e8d1e58a62"
+          },
+          {
+            "name": "created_at",
+            "comment": "",
+            "dataType": "",
+            "default": "",
+            "option": {
+              "autoIncrement": false,
+              "primaryKey": false,
+              "unique": false,
+              "notNull": false
+            },
+            "ui": {
+              "active": false,
+              "pk": false,
+              "fk": false,
+              "pfk": false,
+              "widthName": 60,
+              "widthComment": 60,
+              "widthDataType": 60,
+              "widthDefault": 60
+            },
+            "id": "8f6b6a6a-8455-4aae-918f-fad321378de2"
+          },
+          {
+            "name": "updated_at",
+            "comment": "",
+            "dataType": "",
+            "default": "",
+            "option": {
+              "autoIncrement": false,
+              "primaryKey": false,
+              "unique": false,
+              "notNull": false
+            },
+            "ui": {
+              "active": false,
+              "pk": false,
+              "fk": false,
+              "pfk": false,
+              "widthName": 62.384918212890625,
+              "widthComment": 60,
+              "widthDataType": 60,
+              "widthDefault": 60
+            },
+            "id": "706d9eb6-5013-4fb7-bf1c-5c4518c40500"
+          },
+          {
+            "name": "원목",
+            "comment": "",
+            "dataType": "",
+            "default": "",
+            "option": {
+              "autoIncrement": false,
+              "primaryKey": false,
+              "unique": false,
+              "notNull": false
+            },
+            "ui": {
+              "active": false,
+              "pk": false,
+              "fk": false,
+              "pfk": false,
+              "widthName": 60,
+              "widthComment": 60,
+              "widthDataType": 60,
+              "widthDefault": 60
+            },
+            "id": "a0e8f7e1-1607-48dc-878f-d761ea73cbbf"
+          },
+          {
+            "name": "디자이너",
+            "comment": "",
+            "dataType": "",
+            "default": "",
+            "option": {
+              "autoIncrement": false,
+              "primaryKey": false,
+              "unique": false,
+              "notNull": false
+            },
+            "ui": {
+              "active": false,
+              "pk": false,
+              "fk": false,
+              "pfk": false,
+              "widthName": 60,
+              "widthComment": 60,
+              "widthDataType": 60,
+              "widthDefault": 60
+            },
+            "id": "581e2068-7c6f-4f2c-af36-5e2e8c790cb7"
+          },
+          {
+            "name": "category_id",
+            "comment": "",
+            "dataType": "",
+            "default": "",
+            "option": {
+              "autoIncrement": false,
+              "primaryKey": false,
+              "unique": false,
+              "notNull": true
+            },
+            "ui": {
+              "active": false,
+              "pk": false,
+              "fk": true,
+              "pfk": false,
+              "widthName": 63.72389221191406,
+              "widthComment": 60,
+              "widthDataType": 60,
+              "widthDefault": 60
+            },
+            "id": "40e18ce8-0a86-4e1b-882f-fe184716c284"
+          }
+        ],
+        "ui": {
+          "active": false,
+          "left": 946.25,
+          "top": 319.5,
+          "zIndex": 4,
+          "widthName": 60,
+          "widthComment": 60
+        },
+        "visible": true,
+        "id": "77057a01-7c39-47a6-a49e-867f4352a6ce"
+      },
+      {
+        "name": "order",
+        "comment": "",
+        "columns": [
+          {
+            "name": "id",
+            "comment": "",
+            "dataType": "",
+            "default": "",
+            "option": {
+              "autoIncrement": false,
+              "primaryKey": true,
+              "unique": false,
+              "notNull": true
+            },
+            "ui": {
+              "active": false,
+              "pk": true,
+              "fk": false,
+              "pfk": false,
+              "widthName": 60,
+              "widthComment": 60,
+              "widthDataType": 60,
+              "widthDefault": 60
+            },
+            "id": "41cd8b7d-62f4-46d3-b2b6-48f83d16c076"
+          },
+          {
+            "name": "order_date",
+            "comment": "",
+            "dataType": "",
+            "default": "",
+            "option": {
+              "autoIncrement": false,
+              "primaryKey": false,
+              "unique": false,
+              "notNull": false
+            },
+            "ui": {
+              "active": false,
+              "pk": false,
+              "fk": false,
+              "pfk": false,
+              "widthName": 60.16191101074219,
+              "widthComment": 60,
+              "widthDataType": 60,
+              "widthDefault": 60
+            },
+            "id": "6e5dce50-c83e-48f2-a485-6f0dfaf5627d"
+          },
+          {
+            "name": "order_status",
+            "comment": "",
+            "dataType": "",
+            "default": "",
+            "option": {
+              "autoIncrement": false,
+              "primaryKey": false,
+              "unique": false,
+              "notNull": false
+            },
+            "ui": {
+              "active": false,
+              "pk": false,
+              "fk": false,
+              "pfk": false,
+              "widthName": 68.806884765625,
+              "widthComment": 60,
+              "widthDataType": 60,
+              "widthDefault": 60
+            },
+            "id": "d0bf15de-88f6-475b-ad21-b40b66f3548f"
+          },
+          {
+            "name": "payment_id",
+            "comment": "FK(mock)",
+            "dataType": "",
+            "default": "",
+            "option": {
+              "autoIncrement": false,
+              "primaryKey": false,
+              "unique": false,
+              "notNull": false
+            },
+            "ui": {
+              "active": false,
+              "pk": false,
+              "fk": false,
+              "pfk": false,
+              "widthName": 64.34791564941406,
+              "widthComment": 60,
+              "widthDataType": 60,
+              "widthDefault": 60
+            },
+            "id": "68b46266-6f9a-4787-81be-ba96d977097b"
+          },
+          {
+            "name": "buyer_id",
+            "comment": "FK(mock)",
+            "dataType": "",
+            "default": "",
+            "option": {
+              "autoIncrement": false,
+              "primaryKey": false,
+              "unique": false,
+              "notNull": false
+            },
+            "ui": {
+              "active": false,
+              "pk": false,
+              "fk": false,
+              "pfk": false,
+              "widthName": 60,
+              "widthComment": 60,
+              "widthDataType": 60,
+              "widthDefault": 60
+            },
+            "id": "3e8b5e3a-2a10-49da-ba82-a29f4035207d"
+          },
+          {
+            "name": "delivery_id",
+            "comment": "FK(mock)",
+            "dataType": "",
+            "default": "",
+            "option": {
+              "autoIncrement": false,
+              "primaryKey": false,
+              "unique": false,
+              "notNull": false
+            },
+            "ui": {
+              "active": false,
+              "pk": false,
+              "fk": false,
+              "pfk": false,
+              "widthName": 60,
+              "widthComment": 60,
+              "widthDataType": 60,
+              "widthDefault": 60
+            },
+            "id": "105185e5-e0a7-4851-a4c0-ea5dc39346a1"
+          }
+        ],
+        "ui": {
+          "active": false,
+          "left": 531.5,
+          "top": 962.25,
+          "zIndex": 6,
+          "widthName": 60,
+          "widthComment": 60
+        },
+        "visible": true,
+        "id": "e90a144c-3420-4e52-ac68-cd2846871abd"
+      },
+      {
+        "name": "order_item",
+        "comment": "",
+        "columns": [
+          {
+            "name": "id",
+            "comment": "",
+            "dataType": "",
+            "default": "",
+            "option": {
+              "autoIncrement": false,
+              "primaryKey": true,
+              "unique": false,
+              "notNull": true
+            },
+            "ui": {
+              "active": false,
+              "pk": true,
+              "fk": false,
+              "pfk": false,
+              "widthName": 60,
+              "widthComment": 60,
+              "widthDataType": 60,
+              "widthDefault": 60
+            },
+            "id": "249b39d1-bbc1-4b25-b299-fac4ccbf2bde"
+          },
+          {
+            "name": "order_id",
+            "comment": "",
+            "dataType": "",
+            "default": "",
+            "option": {
+              "autoIncrement": false,
+              "primaryKey": false,
+              "unique": false,
+              "notNull": true
+            },
+            "ui": {
+              "active": false,
+              "pk": false,
+              "fk": true,
+              "pfk": false,
+              "widthName": 60,
+              "widthComment": 60,
+              "widthDataType": 60,
+              "widthDefault": 60
+            },
+            "id": "0d494a44-2ace-46be-87a5-c2a80d1db73c"
+          },
+          {
+            "name": "phone_id",
+            "comment": "",
+            "dataType": "",
+            "default": "",
+            "option": {
+              "autoIncrement": false,
+              "primaryKey": false,
+              "unique": false,
+              "notNull": true
+            },
+            "ui": {
+              "active": false,
+              "pk": false,
+              "fk": true,
+              "pfk": false,
+              "widthName": 60,
+              "widthComment": 60,
+              "widthDataType": 60,
+              "widthDefault": 60
+            },
+            "id": "06880ed8-ac11-4c1f-89dd-e1ce4446d5c0"
+          },
+          {
+            "name": "cloth_id",
+            "comment": "",
+            "dataType": "",
+            "default": "",
+            "option": {
+              "autoIncrement": false,
+              "primaryKey": false,
+              "unique": false,
+              "notNull": true
+            },
+            "ui": {
+              "active": false,
+              "pk": false,
+              "fk": true,
+              "pfk": false,
+              "widthName": 60,
+              "widthComment": 60,
+              "widthDataType": 60,
+              "widthDefault": 60
+            },
+            "id": "df5c6a65-13a7-47d4-a4ac-c42dccaa5b81"
+          },
+          {
+            "name": "furniture_id",
+            "comment": "",
+            "dataType": "",
+            "default": "",
+            "option": {
+              "autoIncrement": false,
+              "primaryKey": false,
+              "unique": false,
+              "notNull": true
+            },
+            "ui": {
+              "active": false,
+              "pk": false,
+              "fk": true,
+              "pfk": false,
+              "widthName": 64.347900390625,
+              "widthComment": 60,
+              "widthDataType": 60,
+              "widthDefault": 60
+            },
+            "id": "efd40040-4412-4005-b7d2-41492c7e93e3"
+          }
+        ],
+        "ui": {
+          "active": false,
+          "left": 534,
+          "top": 713.5,
+          "zIndex": 5,
+          "widthName": 60.33091735839844,
+          "widthComment": 60
+        },
+        "visible": true,
+        "id": "475c0df4-6bd5-4660-adbc-bf21fd731e04"
+      }
+    ],
+    "indexes": []
+  },
+  "memo": {
+    "memos": [
+      {
+        "value": "방법론2. \n\nitem 테이블 까지 없앰. order_item에서 구매하지 않는 아이템은 null값으로 채워진다.",
+        "ui": {
+          "active": true,
+          "left": 95,
+          "top": 27.25,
+          "zIndex": 9,
+          "width": 285,
+          "height": 101
+        },
+        "id": "d63c1f07-6f05-4f22-b160-0965fa58c799"
+      },
+      {
+        "value": "pros\n이 방법을 쓰면, 개발 상품 페이지 쿼리는 빠른데, \n\n\ncons\n\n---\na. 주문목록 query하려면, \n1. null check 먼저 하고,\n2. 해당 아이템의 fk 가지고 아이템 찾는 식일텐데, \n\n테이블에 null값 들어가는게 마음에 안듬. \n뭔가 null 처리 잘못되면 서버 터질거 같고,\nnull checking 하려고 서비스단에 exception handling 해야할 것 같음.\n(코드상 깔끔하지 못함)\n\n\n---\nb. 또한, 상품 종류가 100가지라 상품 테이블이 100가지면, order_item가 받는 상품들의 fk가 100개+가 될텐데, 필드값이 100개인 테이블 개오버인 것 같다.",
+        "ui": {
+          "active": false,
+          "left": 1353.75,
+          "top": 329.75,
+          "zIndex": 7,
+          "width": 464,
+          "height": 328
+        },
+        "id": "98a33b66-cead-4e86-8992-4a4ec04d4181"
+      }
+    ]
+  },
+  "relationship": {
+    "relationships": [
+      {
+        "identification": false,
+        "relationshipType": "ZeroN",
+        "startRelationshipType": "Dash",
+        "start": {
+          "tableId": "873bea83-1683-4030-8811-59488d98422a",
+          "columnIds": [
+            "4be9121c-3f53-4cbb-86e3-2fcca079188c"
+          ],
+          "x": 882.3288269042969,
+          "y": 86.75,
+          "direction": "top"
+        },
+        "end": {
+          "tableId": "873bea83-1683-4030-8811-59488d98422a",
+          "columnIds": [
+            "f68f9bdf-7508-47a7-8437-6d3b5681686c"
+          ],
+          "x": 902.3288269042969,
+          "y": 119.375,
+          "direction": "right"
+        },
+        "constraintName": "fk_category_to_category",
+        "visible": true,
+        "id": "cd306440-ca2c-4692-9f98-5cda92062083"
+      },
+      {
+        "identification": false,
+        "relationshipType": "OneN",
+        "startRelationshipType": "Dash",
+        "start": {
+          "tableId": "873bea83-1683-4030-8811-59488d98422a",
+          "columnIds": [
+            "4be9121c-3f53-4cbb-86e3-2fcca079188c"
+          ],
+          "x": 511.5,
+          "y": 152,
+          "direction": "left"
+        },
+        "end": {
+          "tableId": "81e102b2-bb4f-4bee-9c81-8675cc4dd4b3",
+          "columnIds": [
+            "7aa139c3-a13e-4493-9ad2-83053bbaf12b"
+          ],
+          "x": 265.6559371948242,
+          "y": 315.5,
+          "direction": "top"
+        },
+        "constraintName": "fk_category_to_phone",
+        "visible": true,
+        "id": "8a97f08b-a393-459a-9073-155c904de4e7"
+      },
+      {
+        "identification": false,
+        "relationshipType": "OneN",
+        "startRelationshipType": "Dash",
+        "start": {
+          "tableId": "873bea83-1683-4030-8811-59488d98422a",
+          "columnIds": [
+            "4be9121c-3f53-4cbb-86e3-2fcca079188c"
+          ],
+          "x": 706.9144134521484,
+          "y": 217.25,
+          "direction": "bottom"
+        },
+        "end": {
+          "tableId": "ac179883-b5f2-4655-b8cf-5daa55adc503",
+          "columnIds": [
+            "39ffb4ad-3175-4c7c-9774-c49d1269f1ac"
+          ],
+          "x": 707.2484130859375,
+          "y": 313.75,
+          "direction": "top"
+        },
+        "constraintName": "fk_category_to_cloth",
+        "visible": true,
+        "id": "37d4e264-a629-4b3d-b435-ce64be1e8cb2"
+      },
+      {
+        "identification": false,
+        "relationshipType": "OneN",
+        "startRelationshipType": "Dash",
+        "start": {
+          "tableId": "873bea83-1683-4030-8811-59488d98422a",
+          "columnIds": [
+            "4be9121c-3f53-4cbb-86e3-2fcca079188c"
+          ],
+          "x": 902.3288269042969,
+          "y": 184.625,
+          "direction": "right"
+        },
+        "end": {
+          "tableId": "77057a01-7c39-47a6-a49e-867f4352a6ce",
+          "columnIds": [
+            "40e18ce8-0a86-4e1b-882f-fe184716c284"
+          ],
+          "x": 1121.611946105957,
+          "y": 319.5,
+          "direction": "top"
+        },
+        "constraintName": "fk_category_to_furniture",
+        "visible": true,
+        "id": "f24301c8-6d29-402a-8320-8e15c95c0dd9"
+      },
+      {
+        "identification": false,
+        "relationshipType": "OneN",
+        "startRelationshipType": "Dash",
+        "start": {
+          "tableId": "e90a144c-3420-4e52-ac68-cd2846871abd",
+          "columnIds": [
+            "41cd8b7d-62f4-46d3-b2b6-48f83d16c076"
+          ],
+          "x": 709.4034423828125,
+          "y": 962.25,
+          "direction": "top"
+        },
+        "end": {
+          "tableId": "475c0df4-6bd5-4660-adbc-bf21fd731e04",
+          "columnIds": [
+            "0d494a44-2ace-46be-87a5-c2a80d1db73c"
+          ],
+          "x": 709.6739501953125,
+          "y": 885,
+          "direction": "bottom"
+        },
+        "constraintName": "fk_order_to_order_item",
+        "visible": true,
+        "id": "c09f6b62-7dd2-49ca-b8bd-f0d539af4b58"
+      },
+      {
+        "identification": false,
+        "relationshipType": "ZeroN",
+        "startRelationshipType": "Dash",
+        "start": {
+          "tableId": "81e102b2-bb4f-4bee-9c81-8675cc4dd4b3",
+          "columnIds": [
+            "6cbb7eab-f58e-45f0-a2ed-804b6004e0da"
+          ],
+          "x": 265.6559371948242,
+          "y": 610,
+          "direction": "bottom"
+        },
+        "end": {
+          "tableId": "475c0df4-6bd5-4660-adbc-bf21fd731e04",
+          "columnIds": [
+            "06880ed8-ac11-4c1f-89dd-e1ce4446d5c0"
+          ],
+          "x": 534,
+          "y": 799.25,
+          "direction": "left"
+        },
+        "constraintName": "fk_phone_to_order_item",
+        "visible": true,
+        "id": "b3cbb05d-3326-4756-8fed-4f2bb482ea20"
+      },
+      {
+        "identification": false,
+        "relationshipType": "ZeroN",
+        "startRelationshipType": "Dash",
+        "start": {
+          "tableId": "ac179883-b5f2-4655-b8cf-5daa55adc503",
+          "columnIds": [
+            "0c10c577-633b-432b-a846-4847d55a52c5"
+          ],
+          "x": 707.2484130859375,
+          "y": 608.25,
+          "direction": "bottom"
+        },
+        "end": {
+          "tableId": "475c0df4-6bd5-4660-adbc-bf21fd731e04",
+          "columnIds": [
+            "df5c6a65-13a7-47d4-a4ac-c42dccaa5b81"
+          ],
+          "x": 709.6739501953125,
+          "y": 713.5,
+          "direction": "top"
+        },
+        "constraintName": "fk_cloth_to_order_item",
+        "visible": true,
+        "id": "9535b32d-f32d-4ea9-9ce4-a8ff219949bb"
+      },
+      {
+        "identification": false,
+        "relationshipType": "ZeroN",
+        "startRelationshipType": "Dash",
+        "start": {
+          "tableId": "77057a01-7c39-47a6-a49e-867f4352a6ce",
+          "columnIds": [
+            "4d15a003-66ef-4c0a-90f9-9c059c9d7460"
+          ],
+          "x": 1121.611946105957,
+          "y": 593.5,
+          "direction": "bottom"
+        },
+        "end": {
+          "tableId": "475c0df4-6bd5-4660-adbc-bf21fd731e04",
+          "columnIds": [
+            "efd40040-4412-4005-b7d2-41492c7e93e3"
+          ],
+          "x": 885.347900390625,
+          "y": 799.25,
+          "direction": "right"
+        },
+        "constraintName": "fk_furniture_to_order_item",
+        "visible": true,
+        "id": "e43de7b3-e29b-4125-9cf8-b454b1424219"
+      }
+    ]
+  }
+}
